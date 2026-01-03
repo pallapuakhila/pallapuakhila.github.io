@@ -1,0 +1,19 @@
+.header{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: navy;
+    color: white;
+}
+ .footer{
+        background-color: aqua;
+}
+.container{
+    margin:0px;
+}
+*{
+   margin: 0px; 
+ }
+ .menu{
+    display: flex;
+ }
