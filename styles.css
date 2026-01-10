@@ -17,3 +17,7 @@
  .menu{
     display: flex;
  }
+ .Box{
+    margin: 10pc;
+    padding: auto;
+ }
